@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+data/music/mozart/*.mid
+*.pth
+*.pt
+outputs/music_samples/*.mid
+.vscode/
+.DS_Store
